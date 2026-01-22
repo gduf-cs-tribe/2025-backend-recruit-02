@@ -1,4 +1,4 @@
-### 25届第二轮考核
+# 25届第二轮考核
 
 ## 方向介绍
 
@@ -439,10 +439,10 @@ Response:
 2. 使用 **MarkDown** **语法** 书写考核所需要的所有文档。并提交 .md 格式的文档
    - 什么是 MarkDown ? [什么是 MarkDown](https://www.zhihu.com/question/19963642)
    - 推荐的 MarkDown 语法编辑器：Typora，Obsidian
-3. 代码规范参考
-   - Java：[《阿里巴巴 Java 开发手册》](https://kangroo.oschina.io/ajcg)
+3. 代码规范参考：
+   - Java：[《阿里巴巴 Java 开发手册》](https://developer.aliyun.com/ebook/6561/read?spm=a2c6h.26392459.ebook-detail.2.40461869x584zH)
    - C: [《OpenHarmony C语言编程规范》](https://gitee.com/openharmony/docs/blob/master/zh-cn/contribute/OpenHarmony-c-coding-style-guide.md)
-   - C++: [《Google C++ 风格指南》](https://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)
+   - C++: [《Google C++ 风格指南》](https://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/)
    - Golang: [《Go 语言编码规范》](https://learnku.com/go/wikis/38426)
 
 ## 提交方式
