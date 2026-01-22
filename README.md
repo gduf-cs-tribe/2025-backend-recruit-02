@@ -463,7 +463,7 @@ Response:
       1. README.md 中的图片一定要确保可以被访问到，不要出现图片路径是本地路径这种低级错误。建议在仓库中开一个`image`文件夹来放置所有图片。
       2. 请确保你的仓库被设置为 **public**, 以便我们访问你的仓库。（gitee 的仓库默认为 private，记得修改）
 
-2. 请在第三轮考核截止日期之前，将仓库地址通过问卷的方式提交给我们。
+2. 请在第二轮考核截止日期之前，将仓库地址通过问卷的方式提交给我们。
 
    1. 提交地址：https://fcnkfgz1xonr.feishu.cn/share/base/form/shrcnb690UB0OTnRDYXx0VsmJwn
 
