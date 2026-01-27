@@ -362,7 +362,7 @@ POST /account/api/bill
 Request:
 {
     "userId": 001,
-    "type": 1,
+    "type": 0,
     "amount": 50,
     "categoryName": "购物",
     "remark": "无",
